@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(du -sh *)",
+      "Bash(find . -type f -not -path './.git/*' -exec ls -lh {} \\\\;)",
+      "Bash(sort -k2)",
+      "Bash(rm -f .DS_Store README.md)",
+      "Bash(rm -f *.eps *.pdf *.tif *.gif *.jpg)",
+      "Bash(rm -f *_72ppi.png *_300*.png)",
+      "Bash(pip show:*)",
+      "Bash(python3:*)",
+      "Bash(pip install:*)",
+      "Bash(python -c \"from PIL import Image; print\\('OK'\\)\")",
+      "Bash(python compress_templates.py)",
+      "Bash(rm:*)"
+    ]
+  }
+}
